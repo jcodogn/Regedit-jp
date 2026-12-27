@@ -1,0 +1,28 @@
+COMO GERAR O APK ONLINE (GRATUITAMENTE)
+
+Este projeto inclui um workflow do GitHub Actions que compila o APK na nuvem.
+
+1. Entre em https://github.com e crie uma conta, se necessário.
+2. Crie um repositório chamado RegeditJP (pode ser privado).
+3. Extraia este ZIP.
+4. Envie TODO o conteúdo da pasta RegeditJP-Android para a raiz do repositório.
+   A pasta oculta .github/workflows também precisa ser enviada. Ela contém
+   android-apk.yml, responsável pela compilação automática.
+5. Faça commit na branch main.
+6. Abra a aba Actions do repositório.
+7. Escolha "Build REGEDIT JP APK". Se necessário, toque em "Run workflow".
+8. Aguarde a execução terminar com sucesso.
+9. Abra a execução concluída e baixe o artifact "REGEDIT-JP-debug-apk".
+10. Extraia o ZIP baixado para encontrar app-debug.apk.
+11. Transfira o APK para o Android e instale. O Android poderá pedir autorização
+    para instalar aplicativos dessa origem.
+
+A compilação é feita gratuitamente nos servidores do GitHub Actions, dentro
+ dos limites de uso da conta. O resultado é um APK de depuração (debug), não
+uma versão assinada para publicação na Play Store.
+
+SEGURANÇA E LIMITES:
+Este app é um painel auxiliar de configurações locais. Não injeta código,
+não modifica o Free Fire e não implementa aimbot, ESP, wallhack ou evasão
+anti-cheat. Não existe garantia de "antiban". A senha regeditjp é demonstrativa;
+não use como proteção de informações sensíveis.

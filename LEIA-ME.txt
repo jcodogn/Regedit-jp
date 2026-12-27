@@ -1,0 +1,28 @@
+REGEDIT JP - PROJETO ANDROID STUDIO
+
+Inclui:
+- Tela de login local com senha demonstrativa: regeditjp
+- Painel principal preto/azul
+- Controles ON/OFF para preferências
+- Sliders de suavidade, sensibilidade e resposta ao arrastar
+- Preferências salvas localmente no aparelho
+- Painel flutuante arrastável, com permissão explícita do Android
+- Indicador do estado da conexão Wi-Fi/rede
+
+IMPORTANTE:
+Este aplicativo é um painel de referência/configuração manual. Ele não injeta
+código, não altera memória/arquivos do Free Fire e não implementa aimbot,
+ESP, wallhack, mira automática ou evasão do anti-cheat. Os sliders não alteram
+a mira dentro do jogo. Não existe proteção que garanta ausência de banimento.
+O Wi-Fi é identificado localmente; não funciona como proxy para modificar o jogo.
+
+GERAR APK:
+1. Instale Android Studio e Android SDK Platform 35.
+2. Abra a pasta RegeditJP-Android no Android Studio.
+3. Aguarde a sincronização do Gradle.
+4. Selecione Build > Build Bundle(s) / APK(s) > Build APK(s).
+5. O APK de depuração será gerado em app/build/outputs/apk/debug/app-debug.apk.
+
+Senha demonstrativa: regeditjp
+A autenticação é local e demonstrativa; não use esta senha para proteger dados
+sensíveis nem distribua o app sem implementar autenticação segura.
